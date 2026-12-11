@@ -1,4 +1,6 @@
-# 内容：Claude
-# 数量：2条
+# 内容：Claude（域名 + 桌面端 / Claude Duet 进程）—— 全局前置，走美国家宽
+# 进程规则只按安装包名匹配包路径：包内所有可执行文件（主进程、Helper、XPC、更新器及以后新增的）全部命中，不依赖内部进程名。
+PROCESS-PATH-REGEX,(?i).*/Claude Duet\.app/.*
+PROCESS-PATH-REGEX,(?i).*/Claude\.app/.*
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
